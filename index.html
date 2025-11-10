@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+	<link rel="stylesheet" href="./css/content.css">
+	<link rel="stylesheet" href="./css/styleNav.css">
+	<script src="https://kit.fontawesome.com/fc962e391d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <nav>
+    <input type="text" id="check">
+    <label for="check" class="checkbtn">
+      <i class="fas fa-bars"></i>
+    </label>
+    <a href="" class="enlace">
+      <img src="./img/logo.webp" class="navbar-logo" alt="">
+    </a>
+    <ul>
+      <li>
+        <i class="fa-solid fa-house"></i>
+        <a href="#inicio" onclick="cargarPagina('./pages/inicio.html')">inicio</a>
+      </li>
+      <li>
+        <i class="fa-solid fa-address-card"></i>
+        <a href="#nosotros" onclick="cargarPagina('./pages/nosotros.html')">Nosotros</a>
+      </li>
+      <li>
+        <i class="fa-solid fa-servicestack"></i>
+        <a href="#contactenos" onclick="cargarPagina('./pages/contactenos.html')">Contactenos</a>
+      </li>
+      <li>
+        <i class="fa-solid fa-windows"></i>
+        <a href="#servicios" onclick="cargarPagina('./pages/servicios.html')">Servicios</a>
+      </li>
+      <li>
+        <i class="fa-solid fa-phone"></i>
+        <a href="#productos" onclick="cargarPagina('./pages/productos.html')">Productos</a>
+      </li>
+    </ul>
+  </nav>
+  <div class="Contenido" id="contenido">
+  </div>
+  <footer>
+    Espacio para las redes sociales, enlaces y otros
+  </footer>
+  <script src="./js/script.js"></script>
+</body>
+</html>
